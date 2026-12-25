@@ -1,0 +1,15 @@
+services:
+  clipshift:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      MAX_UPLOAD_BYTES: "524288000"
+      MAX_URL_BYTES: "524288000"
+      MAX_VIDEO_SECONDS: "1800"
+      MAX_CONCURRENT_JOBS: "2"
+    volumes:
+      - clipshift-temp:/tmp/clipshift
+    restart: unless-stopped
+volumes:
+  clipshift-temp:

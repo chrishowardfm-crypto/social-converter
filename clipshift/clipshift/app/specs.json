@@ -1,0 +1,297 @@
+{
+  "youtube": {
+    "label": "YouTube",
+    "formats": [
+      {
+        "id": "yt-landscape-4k",
+        "name": "Standard video \u00b7 4K",
+        "category": "Standard video",
+        "width": 3840,
+        "height": 2160,
+        "ratio": "16:9",
+        "recommended": false,
+        "note": "4K landscape upload; source must contain sufficient detail."
+      },
+      {
+        "id": "yt-landscape-1080",
+        "name": "Standard video \u00b7 1080p",
+        "category": "Standard video",
+        "width": 1920,
+        "height": 1080,
+        "ratio": "16:9",
+        "recommended": true,
+        "note": "YouTube's standard desktop player ratio."
+      },
+      {
+        "id": "yt-landscape-720",
+        "name": "Standard video \u00b7 720p",
+        "category": "Standard video",
+        "width": 1280,
+        "height": 720,
+        "ratio": "16:9",
+        "recommended": false
+      },
+      {
+        "id": "yt-shorts-1080",
+        "name": "Shorts \u00b7 1080p",
+        "category": "Shorts / vertical",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "recommended": true
+      },
+      {
+        "id": "yt-shorts-4k",
+        "name": "Shorts \u00b7 4K canvas",
+        "category": "Shorts / vertical",
+        "width": 2160,
+        "height": 3840,
+        "ratio": "9:16",
+        "recommended": false,
+        "note": "High-resolution export canvas; only useful when the source has sufficient detail."
+      },
+      {
+        "id": "yt-shorts-720",
+        "name": "Shorts \u00b7 720p",
+        "category": "Shorts / vertical",
+        "width": 720,
+        "height": 1280,
+        "ratio": "9:16",
+        "recommended": false
+      },
+      {
+        "id": "yt-square",
+        "name": "Square video",
+        "category": "Square",
+        "width": 1080,
+        "height": 1080,
+        "ratio": "1:1",
+        "recommended": false
+      },
+      {
+        "id": "yt-portrait",
+        "name": "Portrait video",
+        "category": "Portrait",
+        "width": 1080,
+        "height": 1350,
+        "ratio": "4:5",
+        "recommended": false
+      }
+    ]
+  },
+  "instagram": {
+    "label": "Instagram",
+    "formats": [
+      {
+        "id": "ig-reels",
+        "name": "Reels \u00b7 1080p",
+        "category": "Reels",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "recommended": true,
+        "note": "Vertical full-screen export. Instagram's help guidance accepts 1.91:1 through 9:16, with at least 30 fps and 720 pixels."
+      },
+      {
+        "id": "ig-reels-ad",
+        "name": "Reels ad \u00b7 1440p",
+        "category": "Reels / ad creative",
+        "width": 1440,
+        "height": 2560,
+        "ratio": "9:16",
+        "recommended": false,
+        "note": "Meta advertising guidance; ad placement specifications are not a universal organic-upload rule."
+      },
+      {
+        "id": "ig-stories",
+        "name": "Stories \u00b7 1080p",
+        "category": "Stories",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "recommended": false
+      },
+      {
+        "id": "ig-feed-portrait",
+        "name": "Feed portrait",
+        "category": "Feed",
+        "width": 1080,
+        "height": 1350,
+        "ratio": "4:5",
+        "recommended": false
+      },
+      {
+        "id": "ig-feed-square",
+        "name": "Feed square",
+        "category": "Feed",
+        "width": 1080,
+        "height": 1080,
+        "ratio": "1:1",
+        "recommended": false
+      },
+      {
+        "id": "ig-feed-landscape",
+        "name": "Feed landscape",
+        "category": "Feed",
+        "width": 1080,
+        "height": 566,
+        "ratio": "1.91:1",
+        "recommended": false
+      },
+      {
+        "id": "ig-carousel",
+        "name": "Carousel video",
+        "category": "Carousel",
+        "width": 1080,
+        "height": 1350,
+        "ratio": "4:5",
+        "recommended": false,
+        "note": "Use the same dimensions for every slide in a carousel."
+      }
+    ]
+  },
+  "tiktok": {
+    "label": "TikTok",
+    "formats": [
+      {
+        "id": "tt-vertical-1080",
+        "name": "Full-screen vertical \u00b7 1080p",
+        "category": "Standard video",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "recommended": true
+      },
+      {
+        "id": "tt-vertical-720",
+        "name": "Full-screen vertical \u00b7 720p",
+        "category": "Standard video",
+        "width": 720,
+        "height": 1280,
+        "ratio": "9:16",
+        "recommended": false
+      },
+      {
+        "id": "tt-landscape",
+        "name": "Landscape",
+        "category": "Landscape",
+        "width": 1920,
+        "height": 1080,
+        "ratio": "16:9",
+        "recommended": false
+      },
+      {
+        "id": "tt-square",
+        "name": "Square",
+        "category": "Square",
+        "width": 1080,
+        "height": 1080,
+        "ratio": "1:1",
+        "recommended": false
+      }
+    ]
+  },
+  "snapchat": {
+    "label": "Snapchat",
+    "formats": [
+      {
+        "id": "sc-spotlight",
+        "name": "Spotlight \u00b7 1080p",
+        "category": "Spotlight",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "recommended": true
+      },
+      {
+        "id": "sc-stories",
+        "name": "Stories \u00b7 1080p",
+        "category": "Stories",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "recommended": false
+      },
+      {
+        "id": "sc-public",
+        "name": "Public Story \u00b7 1080p",
+        "category": "Public Stories",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "recommended": false
+      }
+    ]
+  },
+  "facebook": {
+    "label": "Facebook",
+    "formats": [
+      {
+        "id": "fb-reels",
+        "name": "Reels \u00b7 1080p",
+        "category": "Reels",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "recommended": true,
+        "note": "Meta's Reels ad guide recommends 9:16; ad specifications may differ from organic uploads."
+      },
+      {
+        "id": "fb-reels-ad",
+        "name": "Reels ad \u00b7 1440p",
+        "category": "Reels / ad creative",
+        "width": 1440,
+        "height": 2560,
+        "ratio": "9:16",
+        "recommended": false,
+        "note": "Meta advertising guidance; ad placement specifications are not a universal organic-upload rule."
+      },
+      {
+        "id": "fb-stories",
+        "name": "Stories \u00b7 1080p",
+        "category": "Stories",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "recommended": false
+      },
+      {
+        "id": "fb-feed-landscape",
+        "name": "Feed landscape",
+        "category": "Feed",
+        "width": 1920,
+        "height": 1080,
+        "ratio": "16:9",
+        "recommended": false
+      },
+      {
+        "id": "fb-feed-square",
+        "name": "Feed square",
+        "category": "Feed",
+        "width": 1080,
+        "height": 1080,
+        "ratio": "1:1",
+        "recommended": false
+      },
+      {
+        "id": "fb-feed-portrait",
+        "name": "Feed portrait",
+        "category": "Feed",
+        "width": 1080,
+        "height": 1350,
+        "ratio": "4:5",
+        "recommended": false
+      },
+      {
+        "id": "fb-instream",
+        "name": "In-stream compatible",
+        "category": "In-stream",
+        "width": 1920,
+        "height": 1080,
+        "ratio": "16:9",
+        "recommended": false,
+        "note": "16:9 H.264/AAC is a conservative compatibility target; actual placement eligibility varies."
+      }
+    ]
+  }
+}
